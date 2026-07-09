@@ -1,4 +1,4 @@
-# K9 Markets: Automated Quantitative Research & Data Synthesis Platform
+# K9 Markets: Automated Quantitative Research & Data Synthesis Platform 
 
 🔗 **Live Production Site:** [k9markets.com](k9markets.com)
 
