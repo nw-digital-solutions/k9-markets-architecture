@@ -46,9 +46,14 @@ Handling unpredictable Large Language Model (LLM) inference latency requires dec
 
 *(Note: The following architecture diagrams are available interactively within the live platform's Help Center).*
 
-*   `![Overall Agent Workflow](./overall_agent_workflow.png)` - **Overall Agent Workflow:** Maps the interaction between the orchestrator and specialized sub-agents.
-*   `![Full-Stack Architecture](./fullstack_workflow_diagram.png)` - **Full-Stack Architecture:** Details the data journey from the Next.js client through the FastAPI core to the Neon database.
-*   `![Quant Pipeline](./quant_pipeline_diagram.png)` - **Quant Pipeline:** Specialized processing maps for real-time tickers, metrics, and technical analysis.
+* <img width="400" alt="Overall Agent Workflow" src="https://github.com/user-attachments/assets/958f545f-9ea8-4c7b-8aa7-a8c8c2ea63e7" />
+**Overall Agent Workflow:** Maps the interaction between the orchestrator and specialized sub-agents.
+
+* <img width="400" alt="Full-Stack Architecture" src="https://github.com/user-attachments/assets/705a700b-cc1c-4fe4-9bf7-eb182049db8e" />
+**Full-Stack Architecture:** Details the data journey from the Next.js client through the FastAPI core to the Neon database.
+
+* <img width="400" alt="Quant Pipeline" src="https://github.com/user-attachments/assets/f042f457-3fbf-45ff-8fd4-418040ccc8cf" />
+**Quant Pipeline:** Specialized processing maps for real-time tickers, metrics, and technical analysis.
 
 ---
 
